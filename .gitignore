@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+generated/
+data/
+*.sqlite
+*.sqlite-*
+*.db
+.env
+.env.*
+.repo-meta.json
