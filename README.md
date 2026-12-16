@@ -35,23 +35,9 @@ Replace `SKILL_ID` with the ID printed by `mine`. Each usage ID identifies one o
 
 ## How the pieces fit
 
-```mermaid
-flowchart TD
-    F[Explicit Beacon endpoint JSONL or synthetic fixture] --> N[Validate and normalize exact fields]
-    N --> D[(SQLite shared history)]
-    D --> Q[Literal scoped search]
-    D --> H[Data-only cross-agent handoff]
-    D --> R[Temporal security review findings]
-    D --> M[Repeated successful workflow evidence]
-    R --> M
-    M --> C[Candidate skill]
-    C --> A[Explicit human approve or reject]
-    A --> S[Approved skill retrieval]
-    S --> U[Explicit usage feedback]
-    U --> P[Rank and suggest retention or retirement]
-```
+![Shared agent memory · Architecture and data flow](docs/architecture.svg)
 
-## CODE MAP
+## Code map
 
 | File | Responsibility |
 | --- | --- |

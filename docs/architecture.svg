@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="696" height="1329" viewBox="0 0 696 1329" role="img" aria-labelledby="title description">
+  <title id="title">Shared agent memory · Architecture and data flow</title>
+  <desc id="description">Explicit Beacon endpoint JSONL or synthetic fixture → Validate and normalize exact fields. Validate and normalize exact fields → SQLite shared history. SQLite shared history → Literal scoped search. SQLite shared history → Data-only cross-agent handoff. SQLite shared history → Temporal security review findings. SQLite shared history → Repeated successful workflow evidence. Temporal security review findings → Repeated successful workflow evidence. Repeated successful workflow evidence → Candidate skill. Candidate skill → Explicit human approve or reject. Explicit human approve or reject → Approved skill retrieval. Approved skill retrieval → Explicit usage feedback. Explicit usage feedback → Rank and suggest retention or retirement.</desc>
+  <style>
+    svg{--bg:#f8fafc;--outline:#c8d7e6;--surface:#fff;--ink:#102947;--soft:#38516c;--border:#a4b9cf;--inverted:#fff;--slate:#526e8a;--cluster:#eef3f9;--tile:#fff}
+    .blue{color:#255cbd}.green{color:#007569}.violet{color:#6747b3}.amber{color:#aa4d11}.red{color:#af3947}.ink{color:var(--ink)}.gray{color:var(--slate)}
+    .page{fill:var(--bg);stroke:var(--outline);stroke-width:1.8}.panel{fill:var(--cluster);stroke:var(--border);stroke-width:1.5;stroke-dasharray:6 5}
+    .node{fill:var(--surface);stroke:currentColor;stroke-opacity:.62;stroke-width:1.8}
+    text{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;text-anchor:middle;font-size:18px;font-weight:600;fill:var(--ink)}
+    .sub{font-size:17px;font-weight:400;fill:var(--soft)}.head{font-size:17px;fill:var(--soft)}.badge{font-size:16px;fill:currentColor}
+    .edge,.glyph{stroke:currentColor;stroke-width:2.65;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .dash{stroke-dasharray:7 6}.edge-bg{stroke:var(--bg);stroke-width:6;fill:none}.arrow{fill:currentColor;stroke:currentColor;stroke-width:1;stroke-linejoin:round}
+    .well{fill:currentColor;fill-opacity:.10}.pill{fill:var(--tile);stroke:currentColor;stroke-opacity:.36;stroke-width:1.2}
+    .ink .node{fill:var(--ink);stroke:var(--ink)}.ink text{fill:var(--inverted)}.ink use{color:var(--inverted)}.ink .well{fill:var(--inverted);fill-opacity:.15}
+    @media(prefers-color-scheme:dark){
+      svg{--bg:#0e1928;--outline:#344862;--surface:#1a2b41;--ink:#e2efff;--soft:#c4d4e9;--border:#526b88;--inverted:#10213a;--slate:#a3bad2;--cluster:#132235;--tile:#14243a}
+      .blue{color:#94baff}.green{color:#64dfc6}.violet{color:#c4adff}.amber{color:#ffbc7f}.red{color:#ff9eac}
+    }
+  </style>
+  <defs>
+    <g id="i-check" class="glyph"><circle cx="24" cy="24" r="20"/><path d="m14 24 7 7 14-15"/></g>
+    <g id="i-db" class="glyph"><ellipse cx="24" cy="10" rx="17" ry="6"/><path d="M7 10v28c0 8 34 8 34 0V10M7 24c0 8 34 8 34 0"/></g>
+    <g id="i-grid" class="glyph"><rect x="5" y="5" width="38" height="38" rx="5"/><path d="M5 17h38M5 30h38M18 5v38m13-38v38"/></g>
+    <g id="i-loop" class="glyph"><path d="M5 20a19 19 0 0 1 35-7l2 4m0-12v12H30m13 11a19 19 0 0 1-35 7l-2-4m0 12V31h12"/></g>
+    <g id="i-rank" class="glyph"><path d="M6 9h36M6 24h26M6 39h15" stroke-width="6"/></g>
+    <g id="i-search" class="glyph"><circle cx="20" cy="20" r="15"/><path d="M31 31l13 13M13 21l4 4 10-11"/></g>
+    <g id="i-shield" class="glyph"><path d="M24 3 6 10v10q0 15 18 25 18-10 18-25V10zM15 23l6 6 12-13"/></g>
+  </defs>
+  <rect x="1" y="1" width="694" height="1327" rx="22" class="page"/>
+  <g transform="translate(26 26)">
+    <g class="gray"><path d="M506,99.46 C506,109.27 506,119.62 506,129.51" class="edge-bg"/><path d="M506,99.46 C506,109.27 506,119.62 506,129.51" class="edge"/><polygon class="arrow" points="509.6,129.35 506,139.65 502.39,129.35"/></g>
+    <g class="gray"><path d="M506,220.33 C506,230.05 506,240.65 506,250.8" class="edge-bg"/><path d="M506,220.33 C506,230.05 506,240.65 506,250.8" class="edge"/><polygon class="arrow" points="509.6,250.49 506,260.79 502.39,250.49"/></g>
+    <g class="gray"><path d="M396.19,333.49 C351.09,347.25 298.65,363.24 252.24,377.4" class="edge-bg"/><path d="M396.19,333.49 C351.09,347.25 298.65,363.24 252.24,377.4" class="edge"/><polygon class="arrow" points="253.35,380.83 242.45,380.39 251.25,373.94"/></g>
+    <g class="gray"><path d="M480.83,333.26 C472.93,343.71 464.04,355.46 455.51,366.73" class="edge-bg"/><path d="M480.83,333.26 C472.93,343.71 464.04,355.46 455.51,366.73" class="edge"/><polygon class="arrow" points="458.62,368.59 449.53,374.63 452.87,364.24"/></g>
+    <g class="gray"><path d="M540.11,333.48 C550.87,346.28 561.4,361.74 567,377.99 578,409.93 586.91,426.71 567,454 537.7,494.14 488.48,515.08 440.99,525.84" class="edge-bg"/><path d="M540.11,333.48 C550.87,346.28 561.4,361.74 567,377.99 578,409.93 586.91,426.71 567,454 537.7,494.14 488.48,515.08 440.99,525.84" class="edge"/><polygon class="arrow" points="441.99,529.31 431.17,527.87 440.53,522.25"/></g>
+    <g class="gray"><path d="M557.08,333.25 C571.43,345.44 585.22,360.58 593,377.99 606.77,408.84 605.96,422.8 593,454 565.66,519.78 505.5,575.25 457.55,611.5" class="edge-bg"/><path d="M557.08,333.25 C571.43,345.44 585.22,360.58 593,377.99 606.77,408.84 605.96,422.8 593,454 565.66,519.78 505.5,575.25 457.55,611.5" class="edge"/><polygon class="arrow" points="459.87,614.27 449.45,617.5 455.58,608.47"/></g>
+    <g class="gray"><path d="M335.46,575.33 C342.29,585.74 349.81,597.21 357,608.18" class="edge-bg"/><path d="M335.46,575.33 C342.29,585.74 349.81,597.21 357,608.18" class="edge"/><polygon class="arrow" points="359.83,605.93 362.46,616.52 353.8,609.88"/></g>
+    <g class="gray"><path d="M389,696.34 C389,706.06 389,716.65 389,726.81" class="edge-bg"/><path d="M389,696.34 C389,706.06 389,716.65 389,726.81" class="edge"/><polygon class="arrow" points="392.6,726.5 389,736.8 385.39,726.5"/></g>
+    <g class="gray"><path d="M389,809.26 C389,818.73 389,829.27 389,839.55" class="edge-bg"/><path d="M389,809.26 C389,818.73 389,829.27 389,839.55" class="edge"/><polygon class="arrow" points="392.6,839.54 389,849.84 385.39,839.54"/></g>
+    <g class="gray"><path d="M389,930.34 C389,940.06 389,950.65 389,960.81" class="edge-bg"/><path d="M389,930.34 C389,940.06 389,950.65 389,960.81" class="edge"/><polygon class="arrow" points="392.6,960.5 389,970.8 385.39,960.5"/></g>
+    <g class="gray"><path d="M389,1043.3 C389,1052.85 389,1063.45 389,1073.67" class="edge-bg"/><path d="M389,1043.3 C389,1052.85 389,1063.45 389,1073.67" class="edge"/><polygon class="arrow" points="392.6,1073.48 389,1083.78 385.39,1073.48"/></g>
+    <g class="gray"><path d="M389,1156.26 C389,1165.73 389,1176.27 389,1186.55" class="edge-bg"/><path d="M389,1156.26 C389,1165.73 389,1176.27 389,1186.55" class="edge"/><polygon class="arrow" points="392.6,1186.54 389,1196.84 385.39,1186.54"/></g>
+    <g class="ink"><rect class="node" x="385.5" y="0" width="241" height="99" rx="14"/><circle class="well" cx="416.5" cy="49.5" r="20"/><use xlink:href="#i-grid" transform="translate(403.3,36.3) scale(.55)"/><text x="527" y="32.5" class="main">Explicit Beacon</text><text x="527" y="55.5" class="main">endpoint JSONL or</text><text x="527" y="78.5" class="main">synthetic fixture</text></g>
+    <g class="violet"><rect class="node" x="368" y="144" width="276" height="76" rx="14"/><circle class="well" cx="399" cy="182" r="20"/><use xlink:href="#i-shield" transform="translate(385.8,168.8) scale(.55)"/><text x="527" y="176.5" class="main">Validate and normalize</text><text x="527" y="199.5" class="main">exact fields</text></g>
+    <g class="green"><rect class="node" x="375.5" y="265" width="261" height="68" rx="14"/><circle class="well" cx="406.5" cy="299" r="20"/><use xlink:href="#i-db" transform="translate(393.3,285.8) scale(.55)"/><text x="527" y="305" class="main">SQLite shared history</text></g>
+    <g class="blue"><rect class="node" x="0" y="382" width="258" height="68" rx="14"/><circle class="well" cx="31" cy="416" r="20"/><use xlink:href="#i-search" transform="translate(17.8,402.8) scale(.55)"/><text x="150" y="422" class="main">Literal scoped search</text></g>
+    <g class="green"><rect class="node" x="284.5" y="378" width="269" height="76" rx="14"/><circle class="well" cx="315.5" cy="416" r="20"/><use xlink:href="#i-grid" transform="translate(302.3,402.8) scale(.55)"/><text x="440" y="410.5" class="main">Data-only cross-agent</text><text x="440" y="433.5" class="main">handoff</text></g>
+    <g class="violet"><rect class="node" x="195" y="499" width="232" height="76" rx="14"/><circle class="well" cx="226" cy="537" r="20"/><use xlink:href="#i-shield" transform="translate(212.8,523.8) scale(.55)"/><text x="332" y="531.5" class="main">Temporal security</text><text x="332" y="554.5" class="main">review findings</text></g>
+    <g class="violet"><rect class="node" x="263.5" y="620" width="251" height="76" rx="14"/><circle class="well" cx="294.5" cy="658" r="20"/><use xlink:href="#i-loop" transform="translate(281.3,644.8) scale(.55)"/><text x="410" y="652.5" class="main">Repeated successful</text><text x="410" y="675.5" class="main">workflow evidence</text></g>
+    <g class="green"><rect class="node" x="287.5" y="741" width="203" height="68" rx="14"/><circle class="well" cx="318.5" cy="775" r="20"/><use xlink:href="#i-rank" transform="translate(305.3,761.8) scale(.55)"/><text x="410" y="781" class="main">Candidate skill</text></g>
+    <g class="violet"><rect class="node" x="248.5" y="854" width="281" height="76" rx="14"/><circle class="well" cx="279.5" cy="892" r="20"/><use xlink:href="#i-shield" transform="translate(266.3,878.8) scale(.55)"/><text x="410" y="886.5" class="main">Explicit human approve</text><text x="410" y="909.5" class="main">or reject</text></g>
+    <g class="violet"><rect class="node" x="250.5" y="975" width="277" height="68" rx="14"/><circle class="well" cx="281.5" cy="1009" r="20"/><use xlink:href="#i-shield" transform="translate(268.3,995.8) scale(.55)"/><text x="410" y="1015" class="main">Approved skill retrieval</text></g>
+    <g class="violet"><rect class="node" x="249.5" y="1088" width="279" height="68" rx="14"/><circle class="well" cx="280.5" cy="1122" r="20"/><use xlink:href="#i-loop" transform="translate(267.3,1108.8) scale(.55)"/><text x="410" y="1128" class="main">Explicit usage feedback</text></g>
+    <g class="green"><rect class="node" x="250.5" y="1201" width="277" height="76" rx="14"/><circle class="well" cx="281.5" cy="1239" r="20"/><use xlink:href="#i-check" transform="translate(268.3,1225.8) scale(.55)"/><text x="410" y="1233.5" class="main">Rank and suggest</text><text x="410" y="1256.5" class="main">retention or retirement</text></g>
+  </g>
+</svg>
